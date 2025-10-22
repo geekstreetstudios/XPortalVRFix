@@ -1,0 +1,17 @@
+{
+  "name": "XPortalVRFix",
+  "version_number": "1.0.0",
+  "description": "VR compatibility fix for XPortal mod - makes the portal configuration UI visible and properly positioned in Valheim VR",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2333",
+    "SpikeHimself-XPortal-1.2.23"
+  ],
+  "website_url": "https://github.com/geekstreetstudios/XPortalVRFix",
+  "namespace": "XPortalVRFix",
+  "authors": [
+    {
+      "name": "enifleR",
+      "url": "https://github.com/geekstreetstudios"
+    }
+  ]
+}
